@@ -1,0 +1,13 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Keep docs/screenshots directory but ignore image source exports if needed
+# Uncomment if you generate large raw exports:
+# docs/screenshots/raw/
