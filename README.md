@@ -4,7 +4,7 @@
 [![Codebase](https://img.shields.io/badge/source-private-red)](#confidentialite)
 [![Domain](https://img.shields.io/badge/domain-logistics%20%26%20sales-darkgreen)](#)
 
-Repository vitrine de mon projet de fin d'etudes (stage PFE) en Genie Logiciel.
+Repository vitrine de mon projet de fin d'etudes (stage PFE) réalisé en 2024 en Genie Logiciel.
 
 Le code source complet est prive (propriete entreprise), mais cette vitrine presente l'architecture, les decisions techniques, les flux metier et les competences mobilisees.
 
